@@ -71,3 +71,32 @@ The application uses a simple data model with meaningful identifiers:
    - Grade level
 
 All data is stored in memory, which means data will be reset when the server restarts.
+
+## Classroom skill demo
+
+The repository includes an `add-school-activity` Copilot skill in
+`.github/skills/add-school-activity/SKILL.md`. In Copilot agent mode, try:
+
+> Use the add-school-activity skill to add a Photography Club. Its description
+> is "Learn photography basics and practice taking creative photos." It meets
+> Wednesdays, 3:30 PM - 4:30 PM, with a maximum of 15 participants.
+
+Review the proposed changes, then run the app to see the new activity.
+`AGENTS.md` supplies ongoing project guidance; the skill supplies a reusable
+workflow for this specific task. To demonstrate clarification, repeat the
+exercise with a different club and leave out its schedule.
+
+### Tool-selection demo
+
+The `diagnose-school-app` skill in
+`.github/skills/diagnose-school-app/SKILL.md` demonstrates choosing between code
+search, terminal/API checks, and browser tools based on the problem. Try:
+
+> Use the diagnose-school-app skill to check whether activities load correctly
+> in the API and on the page. Explain your tool choices. Do not change any files.
+
+For a different path through the workflow, ask it to check signup for a
+nonexistent activity. The skill uses an isolated backend process for signup
+checks, so the running demo's participant lists are not changed. Browser checks
+depend on the tools available in your Copilot session; unavailable checks should
+be reported, not treated as passing.
