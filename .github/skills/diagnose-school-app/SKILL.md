@@ -57,3 +57,9 @@ Report the symptom, tools chosen and why, observed results, likely cause, and
 smallest recommended fix. Separate confirmed facts from hypotheses and list
 checks not performed. Stop only processes you started for this investigation,
 using their specific process IDs.
+
+Include a "Hook feedback" line in the final report:
+- If automatic hook output was observed, quote its result.
+- Otherwise, say "Automatic syntax-hook execution was not confirmed."
+- Explain that syntax checks do not verify API or browser behavior.
+- Do not describe a manually run checker as automatic hook execution.
