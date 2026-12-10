@@ -8,14 +8,21 @@
       "name": "Launch Mergington WebApp",
       "type": "debugpy",
       "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "subProcess": true,
       "module": "uvicorn",
       "args": [
         "src.app:app",
         "--reload",
-        "--reload-include",
-        "src/static/*"
+        "--reload-include=src/static/*"
       ],
-      "jinja": true
+      "jinja": true,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "Uvicorn running on (http://\\S+)",
+        "uriFormat": "%s"
+      }
     }
   ]
 }

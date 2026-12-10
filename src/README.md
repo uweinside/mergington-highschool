@@ -9,19 +9,42 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 ## Getting Started
 
-1. Install the dependencies:
+Open the repository root in VS Code, not just the `src` folder.
+For local development, install Python 3 (verified with Python 3.12), VS Code,
+and the recommended **Python** and **Python Debugger** extensions.
+No database or Node.js installation is required.
 
-   ```
-   pip install fastapi uvicorn
+### Local setup (Windows PowerShell)
+
+1. Create a virtual environment and install all dependencies from the repository root:
+
+   ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
 
-2. Run the application:
+2. Run **Python: Select Interpreter** from the Command Palette and select
+   `.venv\Scripts\python.exe`.
 
-   ```
-   python app.py
+3. Press **F5** and choose **Launch Mergington WebApp** if prompted.
+   The server runs at http://127.0.0.1:8000 and opens the website in your browser.
+   Python and static-file changes trigger automatic reload. Press **Shift+F5** to stop.
+
+   To run without debugging instead:
+
+   ```powershell
+   .\.venv\Scripts\python.exe -m uvicorn src.app:app --reload --reload-include=src/static/*
    ```
 
-3. Open your browser and go to:
+   Port 8000 must be available; stop any previous instance before starting another.
+
+### Codespaces
+
+The dev container installs Python, the VS Code extensions, and the dependencies
+automatically. Press **F5** from the repository root to launch the app.
+
+### API documentation
+
    - API documentation: http://localhost:8000/docs
    - Alternative documentation: http://localhost:8000/redoc
 
