@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "hooks": {
+    "postToolUse": [
+      {
+        "type": "command",
+        "powershell": "& .\\.venv\\Scripts\\python.exe -B .\\.github\\hooks\\check_python_syntax.py",
+        "bash": "python3 -B .github/hooks/check_python_syntax.py",
+        "cwd": ".",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

@@ -1,5 +1,8 @@
 # Getting Started with GitHub Copilot
 
+For local setup and classroom demos of instructions, skills, a custom agent,
+and a syntax-check hook, see the [school app guide](src/README.md).
+
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey uweinside!
