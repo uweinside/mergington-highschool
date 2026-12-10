@@ -38,6 +38,18 @@ activities = {
         "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
         "max_participants": 30,
         "participants": ["john@mergington.edu", "olivia@mergington.edu"]
+    },
+    "Photography Club": {
+        "description": "Learn photography basics and practice taking creative photos.",
+        "schedule": "Wednesdays, 3:30 PM - 4:30 PM",
+        "max_participants": 15,
+        "participants": []
+    },
+    "Astronomy Club": {
+        "description": "Explore stars and planets",
+        "schedule": "Tuesdays, 14:00",
+        "max_participants": 10,
+        "participants": []
     }
 }
 
